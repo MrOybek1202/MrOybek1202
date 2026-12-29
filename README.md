@@ -1,65 +1,125 @@
+<!--
+Profile README — built around real, inspectable projects.
+Keep this page static-first: GitHub-native Markdown and HTML only.
+-->
 
+<div align="center">
 
-<h1 align="center">Привет, я Oybek 👋</h1>
-<h3 align="center">🚀 Frontend-разработчик | 🧠 Будущий предприниматель | 🛠 Строю digital-будущее</h3>
+# Oybek Karimjonov
 
----
+**Software Engineering & Artificial Intelligence**
 
-### 🧩 Обо мне
+*Building software. Exploring AI.*
 
-- 💻 Сейчас работаю над проектом **"Rent-of-Premises"** на React + TypeScript
-- 📚 Постоянно прокачиваю скиллы в **frontend-е**, UI/UX и стартап-менеджменте
-- 💡 Мечтаю построить продукт, который изменит индустрию
-- ⚙️ Настрайваю скиллы по: React, TypeScript, Vite, Tailwind, Firebase
+<br/>
 
----
+`EXPLORE` &nbsp; → &nbsp; `UNDERSTAND` &nbsp; → &nbsp; `CREATE`
 
-### 🗣 Языки программирования и уровень:
-
-| Язык             | Уровень         |
-|------------------|------------------|
-| **JavaScript**   | ⭐⭐⭐⭐☆ (Advanced) |
-| **C#**           | ⭐⭐⭐⭐☆ (Intermediate+) |
-| **C++**          | ⭐⭐☆☆☆ (Beginner) |
-| **HTML/CSS**     | ⭐⭐⭐⭐⭐ (Advanced) |
-| **Python**       | ⭐⭐☆☆☆ (Beginner) |
-| **English**      | ⭐⭐⭐☆☆(Intermediate) |
-| **Russian**      | ⭐⭐⭐⭐⭐ (Native-like) |
-| **Uzbek**        | ⭐⭐⭐⭐⭐ (Native) |
+</div>
 
 ---
 
-### 🛠 Технологии, которые я люблю:
+## Selected work
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=FFD62E)
-![TailwindCSS](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat&logo=tailwind-css)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-000000?style=flat&logo=figma)
+A small collection of projects that show how I approach interfaces, systems, and applied technology.
+
+### [McLaren VELOCITY](https://github.com/MrOybek1202/mclaren-velocity) · [Live experience](https://mclaren.uz)
+
+An immersive 3D automotive experience built around a real-time vehicle scene, cinematic navigation, and an interactive configurator.
+
+**React · Three.js · GSAP · Web Audio API**
+
+- One shared renderer and vehicle instance across six cinematic chapters and the configurator.
+- Customizable body, accent, and wheel colors with dedicated camera views.
+- Project checks, tests, production build, and GitHub Actions deployment.
+
+### [MedPrTest AI](https://github.com/MrOybek1202/medprtest-ai) · [Live demo](https://medprtest-ai.vercel.app/)
+
+An AI-assisted medical exam preparation platform focused on practice, progress tracking, and personalized study.
+
+**React · TypeScript · Supabase · Express · Groq API**
+
+- Medical question bank and AI-assisted question generation.
+- Authentication, database, and realtime capabilities through Supabase.
+- Performance analytics, exam reports, and study recommendations.
+
+### [SlamDunk Store](https://github.com/MrOybek1202/SlamDunk-Store)
+
+A 3D basketball storefront designed as an interactive product experience rather than a conventional catalog.
+
+**React 19 · TypeScript · React Three Fiber · Three.js · GSAP**
+
+- Real-time 3D product scene with a custom ball material.
+- Live customization for colors, seams, and texture presets.
+- Created products can be added directly to the main showcase.
+
+### [Hand Gesture Controller](https://github.com/MrOybek1202/hand-gesture-controller)
+
+A desktop interaction experiment that uses webcam input to control system actions through hand gestures and blink detection.
+
+**Python · OpenCV · MediaPipe · Pycaw · PyAutoGUI**
+
+- Hand landmark tracking for pinch-based volume control.
+- Gesture sequences for media playback and blink input for scrolling.
+- Configurable thresholds, cooldowns, and runtime controls.
 
 ---
 
-### 📈 GitHub статистика
+## Engineering toolkit
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MrOybek1202&show_icons=true&theme=radical" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=MrOybek1202&theme=radical"/>
-</p>
+| Area | Technologies |
+|---|---|
+| **Frontend & product UI** | React, TypeScript, Vite, Tailwind CSS |
+| **3D & interaction** | Three.js, React Three Fiber, GSAP, Web Audio API |
+| **AI & application services** | Python, Supabase, Groq API, Node.js, Express |
+| **Computer vision** | OpenCV, MediaPipe |
 
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrOybek1202&layout=compact&theme=radical&langs_count=8"/>
-</p>
-
----
-
-### 📫 Как связаться со мной:
-
-- Telegram: [@koment_1202](https://t.me/koment_1202)
-- Email: oybek.karimjonov1202@gmail.com
+I choose tools based on the problem, not the other way around. The projects above show where each part of this toolkit has been applied.
 
 ---
 
-<h4 align="center">⚡️ "Code like an artist. Build like a boss." ⚡️</h4>
+## Current direction
 
+I’m interested in the engineering behind useful products: how interfaces connect to services, how systems behave beyond the happy path, and where AI genuinely improves a workflow.
+
+I’m currently deepening my work in **backend engineering, applied AI/ML, and reliable software architecture**.
+
+<details>
+<summary><strong>Field note 01 — How I build</strong></summary>
+
+I prefer understanding a system end to end: the user-facing experience, the data flow, the integration boundaries, and the failure cases.
+
+A feature is not finished just because the happy path works. It should also be understandable, testable, and honest about its limitations.
+
+</details>
+
+<details>
+<summary><strong>Field note 02 — A small challenge</strong></summary>
+
+Pick one of the projects above and look past the screenshots:
+
+- Where does its state live?
+- What happens when an external service is unavailable?
+- Which parts are reusable, and which are specific to the experience?
+- What would you test before shipping the next release?
+
+That is usually where the interesting engineering begins.
+
+</details>
+
+<details>
+<summary><strong>Field note 03 — The work in progress</strong></summary>
+
+Not every experiment belongs in a portfolio. I keep this page focused on projects that can be inspected, run, or meaningfully discussed. Research and unfinished work will appear here when their implementation and evidence are ready.
+
+</details>
+
+---
+
+<div align="center">
+
+**Explore. Understand. Create.**
+
+[GitHub repositories](https://github.com/MrOybek1202?tab=repositories) · [Email](mailto:oybek.karimjonov1202@gmail.com)
+
+</div>
