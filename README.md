@@ -1,125 +1,157 @@
 <!--
-Profile README — built around real, inspectable projects.
-Keep this page static-first: GitHub-native Markdown and HTML only.
+  OYBEK KARIMJONOV — profile system
+  Built with GitHub-supported Markdown and HTML. No JavaScript or external widget dependencies.
 -->
 
 <div align="center">
-
-# Oybek Karimjonov
-
-**Software Engineering & Artificial Intelligence**
-
-*Building software. Exploring AI.*
-
-<br/>
-
-`EXPLORE` &nbsp; → &nbsp; `UNDERSTAND` &nbsp; → &nbsp; `CREATE`
-
+  <img src="https://raw.githubusercontent.com/MrOybek1202/MrOybek1202/main/assets/evolution.svg" alt="From one to many — a visual metaphor for exploration and creation" width="100%" />
+  <br/>
+  <h1>Oybek Karimjonov</h1>
+  <p><strong>Software Engineering &amp; Artificial Intelligence</strong></p>
+  <p><sub>Building software. Exploring AI.</sub></p>
+  <p>
+    <a href="https://github.com/MrOybek1202?tab=repositories">REPOSITORIES</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:oybek.karimjonov1202@gmail.com">CONTACT</a>
+    &nbsp;·&nbsp;
+    <a href="https://mclaren.uz">LIVE 3D EXPERIENCE</a>
+  </p>
 </div>
 
 ---
 
-## Selected work
+<div align="center">
+  <sub>01 / SELECTED WORK</sub>
+  <h2>Things I've built</h2>
+  <p><i>Different problems. Different tools. One goal: make the experience work.</i></p>
+</div>
 
-A small collection of projects that show how I approach interfaces, systems, and applied technology.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MrOybek1202/mclaren-velocity">01 — McLaren VELOCITY ↗</a></h3>
+      <p><sub>INTERACTIVE 3D / WEB EXPERIENCE</sub></p>
+      <p>An immersive automotive experience with cinematic navigation and a real-time vehicle configurator.</p>
+      <p><strong>Engineering focus</strong></p>
+      <ul>
+        <li>One shared Three.js renderer and vehicle instance across six chapters.</li>
+        <li>Independent body, accent and wheel customization.</li>
+        <li>Camera modes, studio lighting and persistent configuration.</li>
+      </ul>
+      <p><sub>React · Three.js · GSAP · Web Audio API</sub></p>
+      <p><a href="https://mclaren.uz">Explore live ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MrOybek1202/medprtest-ai">02 — MedPrTest AI ↗</a></h3>
+      <p><sub>APPLIED AI / PRODUCT ENGINEERING</sub></p>
+      <p>An AI-assisted medical exam preparation platform built around practice, progress tracking and personalized study.</p>
+      <p><strong>Engineering focus</strong></p>
+      <ul>
+        <li>Medical question bank and AI-assisted question generation.</li>
+        <li>Authentication, database and realtime capabilities.</li>
+        <li>Performance analytics, exam reports and study recommendations.</li>
+      </ul>
+      <p><sub>React · TypeScript · Supabase · Express · Groq API</sub></p>
+      <p><a href="https://medprtest-ai.vercel.app/">Try the demo ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MrOybek1202/SlamDunk-Store">03 — SlamDunk Store ↗</a></h3>
+      <p><sub>3D COMMERCE / INTERACTIVE UI</sub></p>
+      <p>A basketball storefront designed as a cinematic product experience rather than a conventional catalog.</p>
+      <p><strong>Engineering focus</strong></p>
+      <ul>
+        <li>Real-time 3D product scene and custom shader-driven material.</li>
+        <li>Live editor for colors, seams and texture presets.</li>
+        <li>Created products can be added to the main showcase.</li>
+      </ul>
+      <p><sub>React 19 · TypeScript · React Three Fiber · Three.js · GSAP</sub></p>
+      <p><a href="https://slam-dunk-store.vercel.app/">Explore demo ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MrOybek1202/hand-gesture-controller">04 — Hand Gesture Controller ↗</a></h3>
+      <p><sub>COMPUTER VISION / DESKTOP AUTOMATION</sub></p>
+      <p>A webcam-based interaction experiment that maps hand gestures and blink input to system actions.</p>
+      <p><strong>Engineering focus</strong></p>
+      <ul>
+        <li>Hand landmark tracking for pinch-based volume control.</li>
+        <li>Gesture sequences for media playback and blink-based scrolling.</li>
+        <li>Configurable thresholds, cooldowns and runtime controls.</li>
+      </ul>
+      <p><sub>Python · OpenCV · MediaPipe · Pycaw · PyAutoGUI</sub></p>
+    </td>
+  </tr>
+</table>
 
-### [McLaren VELOCITY](https://github.com/MrOybek1202/mclaren-velocity) · [Live experience](https://mclaren.uz)
-
-An immersive 3D automotive experience built around a real-time vehicle scene, cinematic navigation, and an interactive configurator.
-
-**React · Three.js · GSAP · Web Audio API**
-
-- One shared renderer and vehicle instance across six cinematic chapters and the configurator.
-- Customizable body, accent, and wheel colors with dedicated camera views.
-- Project checks, tests, production build, and GitHub Actions deployment.
-
-### [MedPrTest AI](https://github.com/MrOybek1202/medprtest-ai) · [Live demo](https://medprtest-ai.vercel.app/)
-
-An AI-assisted medical exam preparation platform focused on practice, progress tracking, and personalized study.
-
-**React · TypeScript · Supabase · Express · Groq API**
-
-- Medical question bank and AI-assisted question generation.
-- Authentication, database, and realtime capabilities through Supabase.
-- Performance analytics, exam reports, and study recommendations.
-
-### [SlamDunk Store](https://github.com/MrOybek1202/SlamDunk-Store)
-
-A 3D basketball storefront designed as an interactive product experience rather than a conventional catalog.
-
-**React 19 · TypeScript · React Three Fiber · Three.js · GSAP**
-
-- Real-time 3D product scene with a custom ball material.
-- Live customization for colors, seams, and texture presets.
-- Created products can be added directly to the main showcase.
-
-### [Hand Gesture Controller](https://github.com/MrOybek1202/hand-gesture-controller)
-
-A desktop interaction experiment that uses webcam input to control system actions through hand gestures and blink detection.
-
-**Python · OpenCV · MediaPipe · Pycaw · PyAutoGUI**
-
-- Hand landmark tracking for pinch-based volume control.
-- Gesture sequences for media playback and blink input for scrolling.
-- Configurable thresholds, cooldowns, and runtime controls.
+<div align="center">
+  <sub><a href="https://github.com/MrOybek1202?tab=repositories">VIEW ALL REPOSITORIES ↗</a></sub>
+</div>
 
 ---
 
-## Engineering toolkit
+<div align="center">
+  <sub>02 / ENGINEERING TOOLKIT</sub>
+  <h2>Tools are chosen by the problem.</h2>
+</div>
 
-| Area | Technologies |
-|---|---|
-| **Frontend & product UI** | React, TypeScript, Vite, Tailwind CSS |
-| **3D & interaction** | Three.js, React Three Fiber, GSAP, Web Audio API |
-| **AI & application services** | Python, Supabase, Groq API, Node.js, Express |
-| **Computer vision** | OpenCV, MediaPipe |
-
-I choose tools based on the problem, not the other way around. The projects above show where each part of this toolkit has been applied.
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>PRODUCT UI</strong></td>
+    <td>React · TypeScript · Vite · Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>3D &amp; MOTION</strong></td>
+    <td>Three.js · React Three Fiber · GSAP · Web Audio API</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>AI &amp; SERVICES</strong></td>
+    <td>Python · Supabase · Groq API · Node.js · Express</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>COMPUTER VISION</strong></td>
+    <td>OpenCV · MediaPipe</td>
+  </tr>
+</table>
 
 ---
 
-## Current direction
-
-I’m interested in the engineering behind useful products: how interfaces connect to services, how systems behave beyond the happy path, and where AI genuinely improves a workflow.
-
-I’m currently deepening my work in **backend engineering, applied AI/ML, and reliable software architecture**.
+<div align="center">
+  <sub>03 / THE DIRECTION</sub>
+  <h2>Explore. Understand. Create.</h2>
+  <p>I'm interested in the engineering behind useful products —<br/>
+  from interfaces and backend systems to applied AI and reliable architecture.</p>
+</div>
 
 <details>
-<summary><strong>Field note 01 — How I build</strong></summary>
-
-I prefer understanding a system end to end: the user-facing experience, the data flow, the integration boundaries, and the failure cases.
-
-A feature is not finished just because the happy path works. It should also be understandable, testable, and honest about its limitations.
-
+  <summary><strong>FIELD NOTE 01 — How I approach a system</strong></summary>
+  <br/>
+  I look beyond the happy path: where state lives, how data moves, where integrations can fail, and how a feature can be tested and maintained.
 </details>
 
 <details>
-<summary><strong>Field note 02 — A small challenge</strong></summary>
-
-Pick one of the projects above and look past the screenshots:
-
-- Where does its state live?
-- What happens when an external service is unavailable?
-- Which parts are reusable, and which are specific to the experience?
-- What would you test before shipping the next release?
-
-That is usually where the interesting engineering begins.
-
+  <summary><strong>FIELD NOTE 02 — A small engineering challenge</strong></summary>
+  <br/>
+  Pick a project and ask:
+  <ul>
+    <li>What are its main boundaries and responsibilities?</li>
+    <li>What happens when an external dependency is unavailable?</li>
+    <li>Which behavior deserves an automated test first?</li>
+  </ul>
+  The interesting engineering usually starts there.
 </details>
 
 <details>
-<summary><strong>Field note 03 — The work in progress</strong></summary>
-
-Not every experiment belongs in a portfolio. I keep this page focused on projects that can be inspected, run, or meaningfully discussed. Research and unfinished work will appear here when their implementation and evidence are ready.
-
+  <summary><strong>FIELD NOTE 03 — Beyond the visible work</strong></summary>
+  <br/>
+  Research and experiments are part of the process. I publish them when the implementation, evidence and limitations can be inspected clearly.
 </details>
 
 ---
 
 <div align="center">
-
-**Explore. Understand. Create.**
-
-[GitHub repositories](https://github.com/MrOybek1202?tab=repositories) · [Email](mailto:oybek.karimjonov1202@gmail.com)
-
+  <p><strong>OYBEK KARIMJONOV</strong></p>
+  <p><sub>SOFTWARE ENGINEERING · ARTIFICIAL INTELLIGENCE</sub></p>
+  <p><a href="mailto:oybek.karimjonov1202@gmail.com">EMAIL</a> &nbsp;·&nbsp; <a href="https://github.com/MrOybek1202">GITHUB</a></p>
+  <sub>EXPLORE / UNDERSTAND / CREATE</sub>
 </div>
