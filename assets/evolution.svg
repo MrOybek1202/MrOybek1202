@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#17243B"/><stop offset="1" stop-color="#080B12"/></radialGradient>
+ <linearGradient id="line" x1="360" y1="50" x2="900" y2="300"><stop stop-color="#91B4FF"/><stop offset=".55" stop-color="#526DAB"/><stop offset="1" stop-color="#D8E5FF"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<g opacity=".18" stroke="#6E86B8" stroke-width="1">
+ <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360"/>
+</g>
+<g transform="translate(690 180)">
+ <g stroke="url(#line)" stroke-width="1.5" opacity=".55">
+  <ellipse rx="210" ry="70" transform="rotate(-22)"/>
+  <ellipse rx="270" ry="100" transform="rotate(26)"/>
+  <ellipse rx="150" ry="128" transform="rotate(68)"/>
+ </g>
+ <g stroke="#7898D8" stroke-width="1.2" opacity=".65">
+  <path d="M0 0L-240 -92M0 0L-170 142M0 0L30 -158M0 0L230 70M0 0L190 -126M0 0L-35 166"/>
+ </g>
+ <g fill="#BFD2FF" filter="url(#glow)">
+  <circle cx="-240" cy="-92" r="4"/><circle cx="-170" cy="142" r="4"/><circle cx="30" cy="-158" r="4"/><circle cx="230" cy="70" r="4"/><circle cx="190" cy="-126" r="4"/><circle cx="-35" cy="166" r="4"/>
+ </g>
+ <g transform="rotate(0)">
+  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+  <circle r="48" stroke="#7898D8" stroke-width="1.5" opacity=".8"/>
+  <path d="M0 -28L28 0L0 28L-28 0Z" fill="#E5EDFF" filter="url(#glow)"/>
+  <circle r="8" fill="#7DA6FF"/>
+ </g>
+ <circle r="66" stroke="#5B79B7" stroke-width="1" opacity=".35">
+  <animate attributeName="r" values="58;72;58" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".18;.55;.18" dur="5s" repeatCount="indefinite"/>
+ </circle>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="68" y="112" fill="#A9BDE9" font-size="14" letter-spacing="5">A CONTINUOUS PROCESS</text>
+ <text x="64" y="177" fill="#F1F5FF" font-size="48" font-weight="600" letter-spacing="1">FROM ONE</text>
+ <text x="64" y="234" fill="#91B4FF" font-size="48" font-weight="600" letter-spacing="1">TO MANY.</text>
+ <path d="M68 266H300" stroke="#5F7FBF" stroke-width="2"/>
+ <text x="68" y="300" fill="#8292B3" font-size="13" letter-spacing="3">EXPLORE  /  UNDERSTAND  /  CREATE</text>
+</g>
+</svg>
